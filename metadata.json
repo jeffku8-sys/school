@@ -1,0 +1,6 @@
+{
+  "name": "小橡果學堂 — 國小考試練習作答系統",
+  "description": "專為國小一至六年級設計的可愛繪本風考試練習作答系統，涵蓋國文、英文、數學、自然、社會五大科目，內建自動語音唸題、插圖解析與成績計算。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
